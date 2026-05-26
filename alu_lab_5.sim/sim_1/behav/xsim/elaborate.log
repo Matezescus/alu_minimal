@@ -1,0 +1,40 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: F:/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_top_behav xil_defaultlib.tb_top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/top.sv" Line 1. Module top doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/shift_right_left.sv" Line 1. Module shift_right_block doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/shift_right_left.sv" Line 5. Module shift_left_block doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/add_sub.sv" Line 1. Module add_block doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/add_sub.sv" Line 10. Module sub_block doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/and_or_xor.sv" Line 1. Module and_block doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/and_or_xor.sv" Line 5. Module or_block doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/and_or_xor.sv" Line 9. Module xor_block doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/special.sv" Line 1. Module special doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/mux4.sv" Line 1. Module mux4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/mux4.sv" Line 1. Module mux4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/mux4.sv" Line 1. Module mux4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/demux4.sv" Line 1. Module demux4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/comp_eq.sv" Line 1. Module comp_eq doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.shift_right_block
+Compiling module xil_defaultlib.shift_left_block
+Compiling module xil_defaultlib.add_block
+Compiling module xil_defaultlib.sub_block
+Compiling module xil_defaultlib.and_block
+Compiling module xil_defaultlib.or_block
+Compiling module xil_defaultlib.xor_block
+Compiling module xil_defaultlib.special
+Compiling module xil_defaultlib.mux4
+Compiling module xil_defaultlib.demux4
+Compiling module xil_defaultlib.comp_eq
+Compiling module xil_defaultlib.top
+Compiling module xil_defaultlib.tb_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_top_behav

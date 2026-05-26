@@ -1,0 +1,14 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+F:/alu_lab_5/alu_lab_5.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,uvm,,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sim_1/new/tb.sv,1774188428,systemVerilog,,,,tb_top,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/add_sub.sv,1774187936,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/and_or_xor.sv,,add_block;sub_block,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/and_or_xor.sv,1774187945,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/comp_eq.sv,,and_block;or_block;xor_block,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/comp_eq.sv,1774187994,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/demux4.sv,,comp_eq,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/demux4.sv,1774187976,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/mux4.sv,,demux4,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/mux4.sv,1774187967,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/shift_right_left.sv,,mux4,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/shift_right_left.sv,1774187958,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/special.sv,,shift_left_block;shift_right_block,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/special.sv,1774188015,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/top.sv,,special,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/alu_lab_5/alu_lab_5.srcs/sources_1/new/top.sv,1774188048,systemVerilog,,F:/alu_lab_5/alu_lab_5.srcs/sim_1/new/tb.sv,,top,,uvm,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,

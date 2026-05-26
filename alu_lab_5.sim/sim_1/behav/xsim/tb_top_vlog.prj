@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../../2025.2/Vivado/data/rsb/busdef" \
+"../../../../alu_lab_5.srcs/sources_1/new/add_sub.sv" \
+"../../../../alu_lab_5.srcs/sources_1/new/and_or_xor.sv" \
+"../../../../alu_lab_5.srcs/sources_1/new/comp_eq.sv" \
+"../../../../alu_lab_5.srcs/sources_1/new/demux4.sv" \
+"../../../../alu_lab_5.srcs/sources_1/new/mux4.sv" \
+"../../../../alu_lab_5.srcs/sources_1/new/shift_right_left.sv" \
+"../../../../alu_lab_5.srcs/sources_1/new/special.sv" \
+"../../../../alu_lab_5.srcs/sources_1/new/top.sv" \
+"../../../../alu_lab_5.srcs/sim_1/new/tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
